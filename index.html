@@ -49,4 +49,782 @@
         .profile-title-box:active {
             transform: translateY(-6px) scale(1.05);
             box-shadow: 0 0 35px rgba(56, 189, 248, 0.6);
-            
+            border-color: #38bdf8;
+        }
+
+        .profile-title-box h1 {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            font-size: 2.2rem;
+            font-weight: 800;
+            text-align: center;
+            background: linear-gradient(270deg, #10b981, #38bdf8, #a855f7, #10b981);
+            background-size: 300% 300%;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: colorMove 4s ease infinite;
+        }
+
+        h2 {
+            font-family: 'Orbitron', sans-serif;
+            color: #38bdf8;
+            font-weight: 800;
+            letter-spacing: 1.2px;
+            text-shadow: 0 0 12px rgba(56, 189, 248, 0.4);
+        }
+
+        .greeting-text {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 1.15rem;
+            font-weight: 600;
+            color: #34d399;
+            letter-spacing: 0.6px;
+        }
+
+        .section {
+            margin-top: 35px;
+            margin-bottom: 40px;
+        }
+
+        /* Cool dark card styling for Favorite Foods & Fruits */
+        .info-card {
+            background: linear-gradient(145deg, #1e293b, #0f172a);
+            border: 2px solid #10b981;
+            border-radius: 18px;
+            padding: 22px 30px;
+            margin-bottom: 28px;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+            transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+        }
+
+        .info-card:hover,
+        .info-card:active {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 30px rgba(56, 189, 248, 0.3);
+            border-color: #38bdf8;
+        }
+
+        .card-title {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 1.25rem;
+            font-weight: 800;
+            margin-top: 0;
+            margin-bottom: 14px;
+            background: linear-gradient(90deg, #34d399, #38bdf8);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            letter-spacing: 0.8px;
+        }
+
+        ul, ol {
+            line-height: 2.1;
+            margin-left: 25px;
+            margin-bottom: 0;
+        }
+
+        /* Cool colored list items that slide & glow on touch/hover */
+        li {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 1.15rem;
+            font-weight: 700;
+            color: #cbd5e1;
+            padding: 4px 12px;
+            border-radius: 10px;
+            transition: transform 0.25s ease, color 0.25s ease, background-color 0.25s ease;
+            cursor: pointer;
+        }
+
+        li:hover,
+        li:active {
+            transform: translateX(12px) scale(1.02);
+            color: #38bdf8;
+            background-color: rgba(56, 189, 248, 0.12);
+        }
+
+        /* Upgraded dark modern table */
+        table {
+            width: 100%;
+            border-collapse: separate;
+            border-spacing: 0;
+            margin-top: 35px;
+            background-color: #1e293b;
+            border: 2px solid #10b981;
+            border-radius: 18px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+        }
+
+        th {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 1.05rem;
+            letter-spacing: 1.2px;
+            text-transform: uppercase;
+            background: linear-gradient(90deg, #059669, #0284c7);
+            color: white;
+            padding: 16px 14px;
+            text-align: center;
+        }
+
+        td {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 1.15rem;
+            font-weight: 700;
+            padding: 15px 18px;
+            border-top: 1px solid #334155;
+            color: #e2e8f0;
+            transition: transform 0.25s ease, background-color 0.25s ease, color 0.25s ease;
+        }
+
+        tr:hover td,
+        tr:active td {
+            background-color: #0f172a;
+            color: #38bdf8;
+        }
+
+        .subject-name {
+            font-family: 'Orbitron', sans-serif;
+            color: #34d399;
+            letter-spacing: 0.5px;
+        }
+
+        .score-num {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 1.2rem;
+            color: #38bdf8;
+            text-align: center;
+        }
+
+        .grade-badge {
+            display: inline-block;
+            padding: 5px 14px;
+            border-radius: 999px;
+            font-family: 'Orbitron', sans-serif;
+            font-size: 0.9rem;
+            font-weight: 800;
+            color: white;
+            transition: transform 0.25s ease;
+        }
+
+        tr:hover .grade-badge,
+        tr:active .grade-badge {
+            transform: scale(1.12);
+        }
+
+        .grade-a {
+            background: linear-gradient(135deg, #10b981, #059669);
+            box-shadow: 0 0 12px rgba(16, 185, 129, 0.5);
+        }
+
+        .grade-b {
+            background: linear-gradient(135deg, #38bdf8, #0284c7);
+            box-shadow: 0 0 12px rgba(56, 189, 248, 0.5);
+        }
+
+        .grade-c {
+            background: linear-gradient(135deg, #f59e0b, #ea580c);
+            box-shadow: 0 0 12px rgba(245, 158, 11, 0.5);
+        }
+
+        .photo-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 18px;
+            margin-top: 18px;
+        }
+
+        .photo-container img {
+            width: 220px;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 16px;
+            border: 3px solid #10b981;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+            transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+        }
+
+        .photo-container img:hover,
+        .photo-container img:active {
+            animation: wiggle 0.5s ease-in-out infinite;
+            box-shadow: 0 0 25px rgba(56, 189, 248, 0.6);
+            border-color: #38bdf8;
+            cursor: pointer;
+        }
+
+        .video-container {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .video-container video,
+        .video-container iframe {
+            width: 260px;
+            height: 460px;
+            max-width: 100%;
+            object-fit: cover;
+            background-color: #000;
+            border-radius: 16px;
+            border: 3px solid #10b981;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+            transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+        }
+
+        .video-container video:hover,
+        .video-container video:active,
+        .video-container iframe:hover,
+        .video-container iframe:active {
+            transform: translateY(-8px) scale(1.04);
+            box-shadow: 0 0 28px rgba(56, 189, 248, 0.6);
+            border-color: #38bdf8;
+        }
+
+        /* =========================================================
+           UNIVERSITY STUDENT REGISTRATION FORM (DARK NEON THEME)
+           ========================================================= */
+        .registration-wrapper {
+            margin-top: 60px;
+            margin-bottom: 40px;
+            background: linear-gradient(145deg, #1e293b, #0f172a);
+            border: 2px solid #10b981;
+            border-radius: 22px;
+            padding: 36px 32px;
+            box-shadow: 0 12px 36px rgba(0, 0, 0, 0.5), 0 0 28px rgba(16, 185, 129, 0.2);
+            transition: border-color 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .registration-wrapper:hover {
+            border-color: #38bdf8;
+            box-shadow: 0 14px 40px rgba(0, 0, 0, 0.55), 0 0 32px rgba(56, 189, 248, 0.28);
+        }
+
+        .reg-header {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            padding-bottom: 24px;
+            margin-bottom: 28px;
+            border-bottom: 1px solid #334155;
+            flex-wrap: wrap;
+        }
+
+        .logo-upload-box {
+            position: relative;
+            width: 84px;
+            height: 84px;
+            border-radius: 50%;
+            border: 3px solid #10b981;
+            box-shadow: 0 0 18px rgba(16, 185, 129, 0.45);
+            overflow: hidden;
+            cursor: pointer;
+            background: linear-gradient(135deg, #059669, #0284c7);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            transition: transform 0.25s ease, border-color 0.25s ease;
+        }
+
+        .logo-upload-box:hover {
+            transform: scale(1.06);
+            border-color: #38bdf8;
+        }
+
+        .logo-upload-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .logo-fallback {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: #ffffff;
+            display: none;
+        }
+
+        .reg-header-text h2 {
+            margin: 0 0 6px 0;
+            font-size: 1.65rem;
+            background: linear-gradient(270deg, #10b981, #38bdf8, #a855f7, #10b981);
+            background-size: 300% 300%;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: colorMove 5s ease infinite;
+        }
+
+        .reg-header-text p {
+            margin: 0;
+            color: #94a3b8;
+            font-size: 0.98rem;
+        }
+
+        .form-section-title {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 1rem;
+            letter-spacing: 1px;
+            color: #34d399;
+            text-transform: uppercase;
+            margin: 26px 0 14px 0;
+            padding-left: 10px;
+            border-left: 4px solid #10b981;
+        }
+
+        .form-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 18px 22px;
+        }
+
+        @media (max-width: 680px) {
+            .form-grid {
+                grid-template-columns: 1fr;
+            }
+            .registration-wrapper {
+                padding: 24px 18px;
+            }
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+            gap: 7px;
+        }
+
+        .form-group label {
+            font-size: 0.98rem;
+            font-weight: 700;
+            color: #e2e8f0;
+        }
+
+        .req {
+            color: #f43f5e;
+            margin-left: 2px;
+        }
+
+        .form-group input,
+        .form-group select {
+            width: 100%;
+            box-sizing: border-box;
+            padding: 12px 14px;
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 1rem;
+            color: #f1f5f9;
+            background-color: #0b1120;
+            border: 1.5px solid #334155;
+            border-radius: 12px;
+            outline: none;
+            transition: border-color 0.25s ease, box-shadow 0.25s ease;
+        }
+
+        .form-group input::placeholder {
+            color: #64748b;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus {
+            border-color: #38bdf8;
+            box-shadow: 0 0 12px rgba(56, 189, 248, 0.35);
+        }
+
+        .error-text {
+            font-size: 0.82rem;
+            color: #fb7185;
+            min-height: 16px;
+        }
+
+        .form-actions {
+            margin-top: 26px;
+            display: flex;
+            gap: 14px;
+            flex-wrap: wrap;
+        }
+
+        .btn-submit {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 1rem;
+            font-weight: 800;
+            letter-spacing: 0.8px;
+            color: #ffffff;
+            background: linear-gradient(90deg, #059669, #0284c7);
+            border: none;
+            border-radius: 12px;
+            padding: 13px 28px;
+            cursor: pointer;
+            box-shadow: 0 0 18px rgba(16, 185, 129, 0.4);
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+        }
+
+        .btn-submit:hover {
+            transform: translateY(-2px) scale(1.02);
+            box-shadow: 0 0 24px rgba(56, 189, 248, 0.6);
+        }
+
+        .btn-reset {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 0.98rem;
+            font-weight: 700;
+            color: #cbd5e1;
+            background: transparent;
+            border: 1.5px solid #475569;
+            border-radius: 12px;
+            padding: 12px 22px;
+            cursor: pointer;
+            transition: border-color 0.25s ease, color 0.25s ease;
+        }
+
+        .btn-reset:hover {
+            border-color: #38bdf8;
+            color: #38bdf8;
+        }
+
+        .toast-msg {
+            display: none;
+            margin-top: 18px;
+            padding: 12px 18px;
+            border-radius: 12px;
+            background: rgba(16, 185, 129, 0.16);
+            border: 1.5px solid #10b981;
+            color: #34d399;
+            font-weight: 700;
+        }
+
+        .btn-remove {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 0.85rem;
+            font-weight: 700;
+            color: #fb7185;
+            background: rgba(244, 63, 94, 0.12);
+            border: 1px solid #f43f5e;
+            border-radius: 8px;
+            padding: 6px 12px;
+            cursor: pointer;
+            transition: background 0.2s ease, color 0.2s ease;
+        }
+
+        .btn-remove:hover {
+            background: #f43f5e;
+            color: #ffffff;
+        }
+
+        .table-scroll {
+            overflow-x: auto;
+        }
+
+        .empty-row td {
+            text-align: center;
+            color: #64748b;
+            font-weight: 500;
+            padding: 20px;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Videos placed at the very top -->
+    <h2>Memes of The Year</h2>
+
+    <div class="video-container">
+        <!-- Video 1: Local MP4 video -->
+        <video controls>
+            <source src="kruprovot.mp4" type="video/mp4">
+            Your browser does not support video.
+        </video>
+
+        <!-- Video 2: YouTube Short 1 -->
+        <iframe 
+            src="https://www.youtube.com/embed/yIeVHKF8Hz4" 
+            title="Jame Sok's Funniest Moments" 
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+            allowfullscreen>
+        </iframe>
+
+        <!-- Video 3: YouTube Short 2 -->
+        <iframe 
+            src="https://www.youtube.com/embed/KusuQZTxJPw" 
+            title="Jane sok meme core" 
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+            allowfullscreen>
+        </iframe>
+    </div>
+
+    <!-- Equal-sized Photos Section -->
+    <div class="section">
+        <p class="greeting-text">Insert photo here wsp miss and mister</p>
+
+        <div class="photo-container">
+            <img src="myphoto.jpg" alt="My Picture">
+            <img src="myphoto.webp" alt="My Picture">
+            <img src="myphotoo.webp" alt="My Picture">
+        </div>
+    </div>
+
+    <!-- Border and Box strictly around "MISTER ERY MISTER" -->
+    <div class="profile-title-box">
+        <h1>MISTER ERY MISTER</h1>
+    </div>
+
+    <!-- Cool Card 1: Favorite Foods -->
+    <div class="info-card">
+        <p class="card-title">This is my favorite foods:</p>
+
+        <ul>
+            <li>Khmer food</li>
+            <li>Kary</li>
+            <li>Fish soup</li>
+        </ul>
+    </div>
+
+    <!-- Cool Card 2: Favorite Fruits -->
+    <div class="info-card">
+        <p class="card-title">This is my favorite fruits:</p>
+
+        <ol>
+            <li>Pine Apple</li>
+            <li>Banana</li>
+            <li>Apple</li>
+        </ol>
+    </div>
+
+    <!-- Cool Styled Subjects & Grades Table -->
+    <table>
+        <tr>
+            <th>Subject</th>
+            <th>Score</th>
+            <th>Grade</th>
+        </tr>
+
+        <tr>
+            <td class="subject-name">JavaScript</td>
+            <td class="score-num">90</td>
+            <td style="text-align: center;"><span class="grade-badge grade-c">Grade C</span></td>
+        </tr>
+
+        <tr>
+            <td class="subject-name">HTML</td>
+            <td class="score-num">80</td>
+            <td style="text-align: center;"><span class="grade-badge grade-b">Grade B</span></td>
+        </tr>
+
+        <tr>
+            <td class="subject-name">CSS</td>
+            <td class="score-num">96</td>
+            <td style="text-align: center;"><span class="grade-badge grade-a">Grade A</span></td>
+        </tr>
+    </table>
+
+    <!-- =========================================================
+         JAMES SOK EM DE UNIVERSITY - STUDENT REGISTRATION FORM
+         ========================================================= -->
+    <section class="registration-wrapper" id="student-registration">
+        <div class="reg-header">
+            <label class="logo-upload-box" title="Click to change logo photo">
+                <input type="file" id="logoFileInput" accept="image/*" style="display: none;">
+                <img id="uniLogoImg" src="20541.jpg" alt="JamesSok Em De University Logo"
+                     onerror="this.style.display='none'; document.getElementById('logoFallback').style.display='block';">
+                <span class="logo-fallback" id="logoFallback">JS</span>
+            </label>
+            <div class="reg-header-text">
+                <h2>JamesSok Em De University</h2>
+                <p>Student Registration Form &mdash; Complete your personal and academic details below.</p>
+            </div>
+        </div>
+
+        <form id="regForm" novalidate>
+            <div class="form-section-title">Personal Information</div>
+            <div class="form-grid">
+                <div class="form-group">
+                    <label for="firstName">First Name <span class="req">*</span></label>
+                    <input type="text" id="firstName" placeholder="Sok" required>
+                    <span class="error-text" id="errFirstName"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="lastName">Last Name <span class="req">*</span></label>
+                    <input type="text" id="lastName" placeholder="Sokun" required>
+                    <span class="error-text" id="errLastName"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="dob">Date of Birth <span class="req">*</span></label>
+                    <input type="date" id="dob" required>
+                    <span class="error-text" id="errDob"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="gender">Gender <span class="req">*</span></label>
+                    <select id="gender" required>
+                        <option value="">Select gender...</option>
+                        <option value="Male">Male</option>
+                        <option value="Female">Female</option>
+                        <option value="Other">Other</option>
+                    </select>
+                    <span class="error-text" id="errGender"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address <span class="req">*</span></label>
+                    <input type="email" id="email" placeholder="student@example.com" required>
+                    <span class="error-text" id="errEmail"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone Number <span class="req">*</span></label>
+                    <input type="tel" id="phone" placeholder="1629" required>
+                    <span class="error-text" id="errPhone"></span>
+                </div>
+            </div>
+
+            <div class="form-section-title">Academic Details</div>
+            <div class="form-grid">
+                <div class="form-group">
+                    <label for="major">Program / Major <span class="req">*</span></label>
+                    <select id="major" required>
+                        <option value="">Choose a major...</option>
+                        <option value="Computer Science & Engineering">Computer Science &amp; Engineering</option>
+                        <option value="Information Technology">Information Technology</option>
+                        <option value="Accounting & Finance">Accounting &amp; Finance</option>
+                        <option value="Business Administration">Business Administration</option>
+                    </select>
+                    <span class="error-text" id="errMajor"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="shift">Study Shift <span class="req">*</span></label>
+                    <select id="shift" required>
+                        <option value="">Select shift...</option>
+                        <option value="Morning">Morning</option>
+                        <option value="Afternoon">Afternoon</option>
+                        <option value="Evening">Evening</option>
+                        <option value="Weekend">Weekend</option>
+                    </select>
+                    <span class="error-text" id="errShift"></span>
+                </div>
+            </div>
+
+            <div class="form-actions">
+                <button type="submit" class="btn-submit">Submit Registration</button>
+                <button type="reset" class="btn-reset" id="resetBtn">Clear Form</button>
+            </div>
+
+            <div class="toast-msg" id="toastMsg">Registration submitted successfully!</div>
+        </form>
+
+        <div class="table-scroll">
+            <table id="studentsTable">
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>DOB</th>
+                        <th>Gender</th>
+                        <th>Email</th>
+                        <th>Phone</th>
+                        <th>Major</th>
+                        <th>Shift</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody id="studentsBody">
+                    <tr class="empty-row">
+                        <td colspan="8">No students registered yet.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <script>
+        // Allow clicking the circular logo to preview any image from device
+        document.getElementById('logoFileInput').addEventListener('change', function (e) {
+            const file = e.target.files[0];
+            if (!file) return;
+            const reader = new FileReader();
+            reader.onload = function (ev) {
+                const img = document.getElementById('uniLogoImg');
+                img.src = ev.target.result;
+                img.style.display = 'block';
+                document.getElementById('logoFallback').style.display = 'none';
+            };
+            reader.readAsDataURL(file);
+        });
+
+        // Student Registration Form validation & live table
+        const regForm = document.getElementById('regForm');
+        const studentsBody = document.getElementById('studentsBody');
+        const toastMsg = document.getElementById('toastMsg');
+        let students = [];
+
+        function setError(id, msg) {
+            document.getElementById(id).textContent = msg;
+        }
+
+        function clearErrors() {
+            ['errFirstName', 'errLastName', 'errDob', 'errGender', 'errEmail', 'errPhone', 'errMajor', 'errShift']
+                .forEach(id => setError(id, ''));
+        }
+
+        function renderStudents() {
+            if (students.length === 0) {
+                studentsBody.innerHTML = '<tr class="empty-row"><td colspan="8">No students registered yet.</td></tr>';
+                return;
+            }
+            studentsBody.innerHTML = students.map((s, idx) => `
+                <tr>
+                    <td>${s.firstName} ${s.lastName}</td>
+                    <td>${s.dob}</td>
+                    <td>${s.gender}</td>
+                    <td>${s.email}</td>
+                    <td>${s.phone}</td>
+                    <td>${s.major}</td>
+                    <td>${s.shift}</td>
+                    <td style="text-align: center;">
+                        <button type="button" class="btn-remove" onclick="removeStudent(${idx})">Remove</button>
+                    </td>
+                </tr>
+            `).join('');
+        }
+
+        window.removeStudent = function (index) {
+            students.splice(index, 1);
+            renderStudents();
+        };
+
+        regForm.addEventListener('submit', function (e) {
+            e.preventDefault();
+            clearErrors();
+
+            const firstName = document.getElementById('firstName').value.trim();
+            const lastName = document.getElementById('lastName').value.trim();
+            const dob = document.getElementById('dob').value;
+            const gender = document.getElementById('gender').value;
+            const email = document.getElementById('email').value.trim();
+            const phone = document.getElementById('phone').value.trim();
+            const major = document.getElementById('major').value;
+            const shift = document.getElementById('shift').value;
+
+            let valid = true;
+            if (!firstName) { setError('errFirstName', 'First name is required.'); valid = false; }
+            if (!lastName) { setError('errLastName', 'Last name is required.'); valid = false; }
+            if (!dob) { setError('errDob', 'Date of birth is required.'); valid = false; }
+            if (!gender) { setError('errGender', 'Please select a gender.'); valid = false; }
+            if (!email || !email.includes('@')) { setError('errEmail', 'Enter a valid email address.'); valid = false; }
+            if (!phone) { setError('errPhone', 'Phone number is required.'); valid = false; }
+            if (!major) { setError('errMajor', 'Please choose a major.'); valid = false; }
+            if (!shift) { setError('errShift', 'Please select a study shift.'); valid = false; }
+
+            if (!valid) return;
+
+            students.push({ firstName, lastName, dob, gender, email, phone, major, shift });
+            renderStudents();
+            regForm.reset();
+
+            toastMsg.style.display = 'block';
+            setTimeout(() => { toastMsg.style.display = 'none'; }, 3500);
+        });
+
+        document.getElementById('resetBtn').addEventListener('click', clearErrors);
+    </script>
+</body>
+</html>
