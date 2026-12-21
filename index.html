@@ -2,7 +2,8 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Forces desktop view on all phones and devices -->
+    <meta name="viewport" content="width=1280">
     <title>MISTER ERY MISTER</title>
     <!-- Import cool modern & sci-fi fonts from Google Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800&family=Poppins:wght@400;600;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
@@ -10,7 +11,10 @@
     <style>
         body {
             font-family: 'Space Grotesk', sans-serif;
-            margin: 40px 7%;
+            margin: 40px auto;
+            padding: 0 50px;
+            max-width: 1200px;
+            min-width: 1100px;
             color: #e2e8f0;
             background: linear-gradient(135deg, #0b1120 0%, #111827 50%, #0f172a 100%);
             min-height: 100vh;
@@ -122,7 +126,6 @@
             margin-bottom: 0;
         }
 
-        /* Cool colored list items that slide & glow on touch/hover */
         li {
             font-family: 'Space Grotesk', sans-serif;
             font-size: 1.15rem;
@@ -227,14 +230,14 @@
 
         .photo-container {
             display: flex;
-            flex-wrap: wrap;
-            gap: 18px;
+            flex-wrap: nowrap;
+            gap: 20px;
             margin-top: 18px;
         }
 
         .photo-container img {
-            width: 220px;
-            height: 220px;
+            width: 240px;
+            height: 240px;
             object-fit: cover;
             border-radius: 16px;
             border: 3px solid #10b981;
@@ -252,16 +255,15 @@
 
         .video-container {
             display: flex;
-            flex-wrap: wrap;
+            flex-wrap: nowrap;
             align-items: center;
-            gap: 20px;
+            gap: 24px;
         }
 
         .video-container video,
         .video-container iframe {
-            width: 260px;
-            height: 460px;
-            max-width: 100%;
+            width: 280px;
+            height: 490px;
             object-fit: cover;
             background-color: #000;
             border-radius: 16px;
@@ -280,7 +282,7 @@
         }
 
         /* =========================================================
-           UNIVERSITY STUDENT REGISTRATION FORM (DARK NEON THEME)
+           UNIVERSITY STUDENT REGISTRATION FORM (DESKTOP NEON THEME)
            ========================================================= */
         .registration-wrapper {
             margin-top: 60px;
@@ -288,7 +290,7 @@
             background: linear-gradient(145deg, #1e293b, #0f172a);
             border: 2px solid #10b981;
             border-radius: 22px;
-            padding: 36px 32px;
+            padding: 36px 40px;
             box-shadow: 0 12px 36px rgba(0, 0, 0, 0.5), 0 0 28px rgba(16, 185, 129, 0.2);
             transition: border-color 0.3s ease, box-shadow 0.3s ease;
         }
@@ -305,7 +307,6 @@
             padding-bottom: 24px;
             margin-bottom: 28px;
             border-bottom: 1px solid #334155;
-            flex-wrap: wrap;
         }
 
         .logo-upload-box {
@@ -375,16 +376,7 @@
         .form-grid {
             display: grid;
             grid-template-columns: repeat(2, 1fr);
-            gap: 18px 22px;
-        }
-
-        @media (max-width: 680px) {
-            .form-grid {
-                grid-template-columns: 1fr;
-            }
-            .registration-wrapper {
-                padding: 24px 18px;
-            }
+            gap: 18px 24px;
         }
 
         .form-group {
@@ -439,7 +431,6 @@
             margin-top: 26px;
             display: flex;
             gap: 14px;
-            flex-wrap: wrap;
         }
 
         .btn-submit {
@@ -509,10 +500,6 @@
             color: #ffffff;
         }
 
-        .table-scroll {
-            overflow-x: auto;
-        }
-
         .empty-row td {
             text-align: center;
             color: #64748b;
@@ -527,13 +514,11 @@
     <h2>Memes of The Year</h2>
 
     <div class="video-container">
-        <!-- Video 1: Local MP4 video -->
         <video controls>
             <source src="kruprovot.mp4" type="video/mp4">
             Your browser does not support video.
         </video>
 
-        <!-- Video 2: YouTube Short 1 -->
         <iframe 
             src="https://www.youtube.com/embed/yIeVHKF8Hz4" 
             title="Jame Sok's Funniest Moments" 
@@ -541,7 +526,6 @@
             allowfullscreen>
         </iframe>
 
-        <!-- Video 3: YouTube Short 2 -->
         <iframe 
             src="https://www.youtube.com/embed/KusuQZTxJPw" 
             title="Jane sok meme core" 
@@ -712,31 +696,28 @@
             <div class="toast-msg" id="toastMsg">Registration submitted successfully!</div>
         </form>
 
-        <div class="table-scroll">
-            <table id="studentsTable">
-                <thead>
-                    <tr>
-                        <th>Name</th>
-                        <th>DOB</th>
-                        <th>Gender</th>
-                        <th>Email</th>
-                        <th>Phone</th>
-                        <th>Major</th>
-                        <th>Shift</th>
-                        <th>Action</th>
-                    </tr>
-                </thead>
-                <tbody id="studentsBody">
-                    <tr class="empty-row">
-                        <td colspan="8">No students registered yet.</td>
-                    </tr>
-                </tbody>
-            </table>
-        </div>
+        <table id="studentsTable">
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>DOB</th>
+                    <th>Gender</th>
+                    <th>Email</th>
+                    <th>Phone</th>
+                    <th>Major</th>
+                    <th>Shift</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody id="studentsBody">
+                <tr class="empty-row">
+                    <td colspan="8">No students registered yet.</td>
+                </tr>
+            </tbody>
+        </table>
     </section>
 
     <script>
-        // Allow clicking the circular logo to preview any image from device
         document.getElementById('logoFileInput').addEventListener('change', function (e) {
             const file = e.target.files[0];
             if (!file) return;
@@ -750,7 +731,6 @@
             reader.readAsDataURL(file);
         });
 
-        // Student Registration Form validation & live table
         const regForm = document.getElementById('regForm');
         const studentsBody = document.getElementById('studentsBody');
         const toastMsg = document.getElementById('toastMsg');
